@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "branch_tree": {
+      "command": "node",
+      "args": [
+        "${PLUGIN_ROOT}/server.mjs"
+      ]
+    }
+  }
+}

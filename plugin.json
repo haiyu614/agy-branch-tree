@@ -1,0 +1,21 @@
+{
+  "name": "conversation-branch-tree",
+  "displayName": "Conversation Branch Tree (对话分支树)",
+  "version": "1.0.0",
+  "description": "Visual parent-child conversation branch tree manager for Antigravity: automatically reconstructs fork lineages, visualizes multi-level branch graphs, 1-click branches from any turn, compares sibling branches side by side, and jumps directly between chats.",
+  "author": {
+    "name": "haiyu614",
+    "url": "https://github.com/haiyu614"
+  },
+  "homepage": "https://github.com/haiyu614/agy-branch-tree",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/haiyu614/agy-branch-tree.git"
+  },
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "打开对话分支树面板，可视化查看当前对话与历史分支",
+    "从当前对话的指定轮次创建一个新的子分支",
+    "把相关的对话组织成父子分支树并对比不同分支的进展"
+  ]
+}

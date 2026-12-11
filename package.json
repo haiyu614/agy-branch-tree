@@ -1,0 +1,16 @@
+{
+  "name": "agy-branch-tree",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Visual parent-child conversation branch tree Sidecar & MCP plugin for Google Antigravity",
+  "scripts": {
+    "build:ui": "node scripts/build-ui.mjs",
+    "test": "node --test test/*.test.mjs",
+    "install:local": "node scripts/install.mjs"
+  },
+  "devDependencies": {
+    "@modelcontextprotocol/ext-apps": "^2.0.4",
+    "esbuild": "^0.28.2"
+  }
+}

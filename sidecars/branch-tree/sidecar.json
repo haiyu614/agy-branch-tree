@@ -1,0 +1,21 @@
+{
+  "command": "node",
+  "args": ["main.mjs"],
+  "restart_policy": "always",
+  "display_name": "Branch Tree",
+  "description": "Visual parent-child conversation branch tree: 1-click auto-branch from any turn, automatic native Fork detection, branch diff, and instant conversation switching.",
+  "has_web_ui": true,
+  "agent_permissions": {
+    "allows_user_interactions": true
+  },
+  "ui_config": {
+    "display_name": "Branch Tree",
+    "views": [
+      {
+        "path": "/",
+        "entrypoint": "SIDECAR_UI_ENTRYPOINT_AUX_PANE",
+        "title": "Branch Tree"
+      }
+    ]
+  }
+}
